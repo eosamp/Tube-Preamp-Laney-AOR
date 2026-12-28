@@ -1,0 +1,156 @@
+(footprint "C_WIMA_.68_D7.5mm_W5.0mm_P5.00mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7.5*5.0mm^2, Capacitor, http://www.vishay.com/docs/28535/vy2series.pdf")
+	(tags "C Disc series Radial pin pitch 5.00mm diameter 7.5mm width 5.0mm Capacitor")
+	(property "Reference" "REF**"
+		(at -2.2225 0.127 90)
+		(layer "F.SilkS")
+		(uuid "4b79eb32-7d44-4220-b17e-02ac17bd938d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ".68"
+		(at 2.794 -1.0795 0)
+		(layer "F.Fab")
+		(uuid "305a1354-517d-4b96-b9e1-0281b50588d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2acc0229-23fa-4911-9ea0-8a29395ac1d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "656af3eb-e4f4-4a38-ab03-2d61b232c539")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.37 -2.62)
+		(end 6.37 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0fa5077b-f529-447f-aea0-182893f2f777")
+	)
+	(fp_line
+		(start -1.37 2.62)
+		(end -1.37 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c3ef0ce4-5054-492e-9aca-d27bc249d983")
+	)
+	(fp_line
+		(start 6.37 -2.62)
+		(end 6.37 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a26d8d9-5cbe-48a2-844f-5474115efc22")
+	)
+	(fp_line
+		(start 6.37 2.62)
+		(end -1.37 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a4c6e11-115f-4960-ad87-81180ac92303")
+	)
+	(fp_rect
+		(start -1.5 -2.75)
+		(end 6.5 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8f77be02-4868-47c9-9b62-99c096da10c5")
+	)
+	(fp_rect
+		(start -1.25 -2.5)
+		(end 6.25 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8fd8aab8-f707-4b61-a493-c9e32cab71eb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.4765 1.0795 0)
+		(layer "F.Fab")
+		(uuid "155c15d7-023c-40d2-9d22-ecbd93ade608")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c2b9692a-b5a3-43c6-a1e4-52b40f24baf8")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bc8f2984-c755-4776-be7a-f4fb107de814")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.5mm_W5.0mm_P5.00mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

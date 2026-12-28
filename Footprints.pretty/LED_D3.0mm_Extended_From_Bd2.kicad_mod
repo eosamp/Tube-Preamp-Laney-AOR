@@ -1,0 +1,221 @@
+(footprint "LED_D3.0mm_Extended_From_Bd2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "LED, Round, FlatTop, diameter 3.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-47XEC(Ver.9A).pdf")
+	(tags "LED Round FlatTop diameter 3.0mm 2 pins")
+	(property "Reference" "REF**"
+		(at 4.2 0 90)
+		(layer "B.SilkS")
+		(uuid "8ea56186-b68f-40f8-938e-5871eb8292e3")
+		(effects
+			(font
+				(size 0.635 0.635)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "LED Green"
+		(at 1.375 -0.75 0)
+		(layer "F.Fab")
+		(uuid "0c101423-b78d-428f-9b73-31ef7d96d3a8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4397cef-4168-48a0-8ff4-fa8c30202b82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Light emitting diode"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b22e30e-7db2-4b0b-81d8-5d3b222a222c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Pins" "1=K 2=A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "099dcb68-0d8e-4641-a577-4ddde812c82b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 1.27 0)
+		(end 1.28 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9a92c15c-ae3e-40db-b367-9c1a21cca517")
+	)
+	(fp_line
+		(start -0.97 -1.02)
+		(end -0.97 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "a3f7339c-9e95-40c3-aebd-2df010c4087f")
+	)
+	(fp_line
+		(start -0.29 -1.125)
+		(end -0.29 -0.952)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "35a45466-035a-4977-8032-8839ff94a84b")
+	)
+	(fp_line
+		(start -0.29 0.962)
+		(end -0.29 1.125)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "ca673232-ffe4-4e14-be95-ec7cdb6e9fb2")
+	)
+	(fp_arc
+		(start 0.229039 -1.08)
+		(mid 1.270117 -1.5)
+		(end 2.31113 -1.079837)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "4a88684e-3c8c-45e1-b8dd-90f4c2caf917")
+	)
+	(fp_arc
+		(start 2.31113 1.079837)
+		(mid 1.270117 1.5)
+		(end 0.229039 1.08)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "e2df5589-6996-4042-87bf-d79565fe1088")
+	)
+	(fp_line
+		(start -1.15 -1.2)
+		(end -1.15 1.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3f2c572d-cff9-4240-964b-a23dd4db0e76")
+	)
+	(fp_line
+		(start -1.15 1.175)
+		(end 3.7 1.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89b4330b-f30a-4cf7-8a27-239442af5859")
+	)
+	(fp_line
+		(start 3.7 -1.2)
+		(end -1.15 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "662557c9-9bd7-4881-b41d-1c5f93a9d327")
+	)
+	(fp_line
+		(start 3.7 1.175)
+		(end 3.7 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "50496fc3-4e85-45cc-9b6f-ed2ee1bb8184")
+	)
+	(fp_line
+		(start -0.23 -1.16619)
+		(end -0.23 1.16619)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "671fa9d3-c100-4606-af5f-d0f9c059ecf0")
+	)
+	(fp_circle
+		(center 1.27 0)
+		(end 2.77 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "661586df-aa2c-4c6b-a1b9-bfaa326de225")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1bdd4418-997d-4f04-9f5e-719e93b439ac")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "47b2f2f0-1808-47ee-8c57-6056e60567ab")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm_FlatTop.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

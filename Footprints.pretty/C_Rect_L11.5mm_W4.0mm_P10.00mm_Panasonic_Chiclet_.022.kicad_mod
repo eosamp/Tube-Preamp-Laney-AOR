@@ -1,0 +1,176 @@
+(footprint "C_Rect_L11.5mm_W4.0mm_P10.00mm_Panasonic_Chiclet_.022"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=10.00mm, length*width=11.5*4.0mm^2, Capacitor, https://en.tdk.eu/inf/20/20/db/fc_2009/MKT_B32560_564.pdf")
+	(tags "C Rect series Radial pin pitch 10.00mm length 11.5mm width 4.0mm Capacitor")
+	(property "Reference" "REF**"
+		(at 11.524 0.0635 270)
+		(layer "F.SilkS")
+		(uuid "a28be656-8eba-4b8d-bbd7-c3404bbd9b06")
+		(effects
+			(font
+				(size 0.889 0.889)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ".022"
+		(at 5.1905 -0.762 0)
+		(layer "F.Fab")
+		(uuid "d36300b3-ea69-45cf-9848-cb63a279fa00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5a2eb5e-de98-4469-83fc-e87b338c6137")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "820f212b-e983-4429-8d0c-b8e90da72bef")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -0.87 -2.12)
+		(end 10.87 -2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7535cdf-5d5d-4fbb-b9cf-986187c599e0")
+	)
+	(fp_line
+		(start -0.87 -0.57)
+		(end -0.87 -2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1ab2750-d664-45de-8691-10a0a60794ea")
+	)
+	(fp_line
+		(start -0.87 2.12)
+		(end -0.87 0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "609dea81-d417-4d7f-ab3a-4c51c1badcca")
+	)
+	(fp_line
+		(start 10.87 -2.12)
+		(end 10.87 -0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e9ae2e7e-8391-4452-bb63-0b8f85fcc216")
+	)
+	(fp_line
+		(start 10.87 0.57)
+		(end 10.87 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "abe7f706-5397-41cc-acd2-cd983f489abc")
+	)
+	(fp_line
+		(start 10.87 2.12)
+		(end -0.87 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e60d7afb-68fa-49ec-abcc-1a5a6463c114")
+	)
+	(fp_rect
+		(start -1.05 -2.25)
+		(end 11.05 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "65af160c-5ab6-4d35-b3f8-4d58667c1ace")
+	)
+	(fp_rect
+		(start -0.75 -2)
+		(end 10.75 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "86a46bfb-f33d-42bc-a0fa-9dde8f6ee8a2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5 0.889 0)
+		(layer "F.Fab")
+		(uuid "960ec30c-3003-48f4-bfce-371792da75e2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d5ec2a60-53db-4a85-b18c-f96a409249d4")
+	)
+	(pad "2" thru_hole circle
+		(at 10 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "13cef0d8-c6b9-47c9-bd5f-675b836e48bd")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L11.5mm_W4.0mm_P10.00mm_MKT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

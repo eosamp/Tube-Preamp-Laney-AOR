@@ -1,0 +1,140 @@
+(footprint "PAD_Solder_0.5sqmm_1x01_D0.9mm_OD2.3mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Soldered wire connection, for a single 0.5 mm² wire, reinforced insulation, conductor diameter 0.9mm, outer diameter 2.3mm, size source Multi-Contact FLEXI-xV 0.50 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=11), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+	(tags "connector wire 0.5sqmm")
+	(property "Reference" "REF**"
+		(at -0.4 -1.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5148de82-800b-44a3-b63f-19b3ca9f0598")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.125)
+			)
+		)
+	)
+	(property "Value" "Conn_01x01"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2924271-7cd2-498e-a467-bfea672b441e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84c53bf2-3b91-426c-b209-03a576216f8a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ef57c41-3fb1-403d-8ff9-b43d4f7dbd24")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files)
+	(fp_line
+		(start -2.25 -0.8)
+		(end -2.25 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "be180000-5176-463b-be23-8aa9108b77cf")
+	)
+	(fp_line
+		(start -2.25 2.5)
+		(end 1.05 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b8af81d4-e7a0-4b6a-bc7a-dc8b6cd62ef3")
+	)
+	(fp_line
+		(start 1.05 -0.8)
+		(end -2.25 -0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1042d3f7-0d68-4daa-90bc-f21af7f899cc")
+	)
+	(fp_line
+		(start 1.05 2.5)
+		(end 1.05 -0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "34516048-655b-460b-813a-e9d423788666")
+	)
+	(fp_circle
+		(center -0.6 0.85)
+		(end 0.55 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ae87b406-d29d-44b3-bba9-4ee6755c15bd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.543 -0.547 0)
+		(layer "F.Fab")
+		(uuid "17627e7d-fd0d-48cd-8100-7eedc026ddfa")
+		(effects
+			(font
+				(size 0.381 0.381)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -0.6 0.85)
+		(size 2.3 2.3)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.108696)
+		(uuid "55007700-f96e-4d23-9dd2-3503a55ef9a5")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.3mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,254 @@
+(footprint "R_Axial_DIN0309_L9.0mm_D3.2mm_P15.24mm_YAG1watt"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Resistor, Axial_DIN0309 series, Axial, Horizontal, pin pitch=15.24mm, 0.5W = 1/2W, length*diameter=9*3.2mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
+	(tags "Resistor Axial_DIN0309 series Axial Horizontal pin pitch 15.24mm 0.5W = 1/2W length 9mm diameter 3.2mm")
+	(property "Reference" "REF**"
+		(at -1.8415 -0.0635 90)
+		(layer "F.SilkS")
+		(uuid "51a10c83-2570-494f-8cbb-8b7532ac7f7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "100k"
+		(at 7.414 0.726 180)
+		(layer "F.Fab")
+		(uuid "31c35bcd-1501-4242-86ae-5abc1bb71e1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c17bc03-3245-478d-9234-c320ac71cafa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8cf0f1c-6415-4053-9e8b-b2bb55354eea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.04 0)
+		(end 3 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ab0a5a0-aad7-415d-b3b8-d77474d33126")
+	)
+	(fp_line
+		(start 3 -1.72)
+		(end 3 1.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "288ac5bd-e8ce-49fb-91a5-36181967376d")
+	)
+	(fp_line
+		(start 3 1.72)
+		(end 12.24 1.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bde56f51-cd88-42cc-a25a-7712b12dc47f")
+	)
+	(fp_line
+		(start 12.24 -1.72)
+		(end 3 -1.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "924141a2-bb2b-49e1-bf65-4a67af967b9c")
+	)
+	(fp_line
+		(start 12.24 1.72)
+		(end 12.24 -1.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5e18fdd-2555-4bce-a677-9450cdde3b88")
+	)
+	(fp_line
+		(start 14.2 0)
+		(end 12.24 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73d0f36c-d7b2-4d47-b452-49eda986c847")
+	)
+	(fp_line
+		(start -1.05 -1.85)
+		(end -1.05 1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ea9759a1-5fd1-4731-bc29-501f678f1f7e")
+	)
+	(fp_line
+		(start -1.05 1.85)
+		(end 16.29 1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5b29bfff-5d50-4c66-809a-5e1390e941b0")
+	)
+	(fp_line
+		(start 16.29 -1.85)
+		(end -1.05 -1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "322cc8d3-b7ba-459a-a22f-b374dddd93f8")
+	)
+	(fp_line
+		(start 16.29 1.85)
+		(end 16.29 -1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "331a4fcc-45ed-4cea-a920-71eb9048b8e2")
+	)
+	(fp_line
+		(start 0 0)
+		(end 3.12 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c3a64fcf-8f7a-4192-a22c-2aa9f643efa0")
+	)
+	(fp_line
+		(start 3.12 -1.6)
+		(end 3.12 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6aead90-b90b-4d36-9ec5-db7cd25678d2")
+	)
+	(fp_line
+		(start 3.12 1.6)
+		(end 12.12 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c59dbef-e826-4ed0-8f3f-5cee504866c1")
+	)
+	(fp_line
+		(start 12.12 -1.6)
+		(end 3.12 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9972042f-b249-4898-915c-27da92736bd1")
+	)
+	(fp_line
+		(start 12.12 1.6)
+		(end 12.12 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c1b8f0c-339f-4cbd-a1d9-1a100c84b832")
+	)
+	(fp_line
+		(start 15.24 0)
+		(end 12.12 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31d1cb24-13b0-4e2f-9dd5-4c3ee7de2bc3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.414 -0.671 180)
+		(layer "F.Fab")
+		(uuid "33e545c4-fb21-4d43-9bff-86783f70ecd8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a26f5f32-4c24-4c58-be76-663b42d38b3f")
+	)
+	(pad "2" thru_hole oval
+		(at 15.24 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "667679e8-34aa-431f-a832-925a83eb8f18")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P15.24mm_Horizontal.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
